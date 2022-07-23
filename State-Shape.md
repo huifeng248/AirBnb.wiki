@@ -1,5 +1,5 @@
-```json
-{store = {
+```
+store = {
     session: {},
     spots: {
        spotId: {
@@ -13,5 +13,5 @@
             spot: {spotData for the booking}
         }
     }
-}}
+}
 ```
