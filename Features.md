@@ -1,2 +1,2 @@
-Spots (Full CRUD)
-Bookings (Create, Read, and Delete)
+* Spots (Full CRUD)
+* Bookings (Create, Read, and Delete)
