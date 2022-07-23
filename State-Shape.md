@@ -1,5 +1,5 @@
 ```json
-store = {
+"store" = {
     session: {},
     spots: {
        spotId: {
