@@ -1,15 +1,13 @@
 ### About AbbyBnb
 * Welcome to the AbbyBnb wiki!
+
+* AbbyBnb is web application inspired by Airbnb that it provides an online marketplace for lodging, primarily homestay for vacation rentals and tourism activities. [Click here to view AbbyBnb live site.](https://abbybnb.herokuapp.com/) 
+
+**Please see below links to the project wiki:**
 [API Documentation](https://github.com/huifeng248/AirBnb/wiki/API-Documentation)
 [DataBase Schema](https://github.com/huifeng248/AirBnb/wiki/Database-Schema)
 [Features](https://github.com/huifeng248/AirBnb/wiki/Features)
 [State Shape](https://github.com/huifeng248/AirBnb/wiki/State-Shape)
-
-
-* AbbyBnb is web application inspired by Airbnb that it provides an online marketplace for lodging, primarily homestay for vacation rentals and tourism activities. [Click here to view AbbyBnb live site.](https://abbybnb.herokuapp.com/) 
-
-*** Please see below links to the project wiki:**
-
 
 **This Project is built with **
 * JavaScript
