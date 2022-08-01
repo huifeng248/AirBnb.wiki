@@ -26,19 +26,19 @@ You will be able to test the feature without signing up by click on the "Demo" b
 
 ![Untitled (3)](https://user-images.githubusercontent.com/91226395/180582091-c869004f-69da-4ed4-82b1-4afb2eb7f758.png)
 
-Log In page
+**Log In page**
 <img width="809" alt="image" src="https://user-images.githubusercontent.com/91226395/182057567-20425177-8543-4160-9f3f-2e16085dda56.png">
 
 Signup Page
 <img width="809" alt="image" src="https://user-images.githubusercontent.com/91226395/182057615-2b54781d-e0e8-498c-b971-4df7ff405ca9.png">
 
-Spot detail page 
+**Spot detail page **
 <img width="1368" alt="image" src="https://user-images.githubusercontent.com/91226395/182057722-b0d18154-277b-4d65-81df-764b405901da.png">
 
-Managing spot listing 
-<img width="1368" alt="image" src="https://user-images.githubusercontent.com/91226395/182057775-745b6954-f925-413a-9515-8fb67f255e3c.png">
+**Managing spot listing **
+<img width="1368" alt="image" src="https://user-images.githubusercontent.com/91226395/182058689-1d170074-fb8e-4dff-b760-c22fabedcc3f.png">
 
-Managing review
+**Managing review**
 <img width="1368" alt="image" src="https://user-images.githubusercontent.com/91226395/182057841-a623a6f5-cb64-4ce0-86fa-135e8a9fb532.png">
 
  
