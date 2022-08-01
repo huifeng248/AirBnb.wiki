@@ -3,13 +3,25 @@ store = {
     session: {},
     spots: {
        spotId: {
-           spotData
+           id,
+           ownerId,
+           address,
+           city,
+           lat,
+           lng,
+           name,
+           description,
+           price,
+           previewImage,
         }
     },
     Reviews: {
         Id: {
-            ReviewData,
-            user: {userData }.
+            id,
+            userId,
+            spotId,
+            review,
+            stars
         }
     }
 }
