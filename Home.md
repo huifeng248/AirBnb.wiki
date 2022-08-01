@@ -7,7 +7,7 @@
 [API Documentation](https://github.com/huifeng248/AirBnb/wiki/API-Documentation)\
 [DataBase Schema](https://github.com/huifeng248/AirBnb/wiki/Database-Schema)\
 [Features](https://github.com/huifeng248/AirBnb/wiki/Features)\
-[State Shape](https://github.com/huifeng248/AirBnb/wiki/State-Shape)\
+[State Shape](https://github.com/huifeng248/AirBnb/wiki/State-Shape)
 
 **This Project is built with **
 * JavaScript
